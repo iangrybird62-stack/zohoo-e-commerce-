@@ -407,7 +407,7 @@ function init() {
   $("#retryVerify").addEventListener("click", verifyPayment);
   $("#checkoutModal").addEventListener("click", (e) => { if (e.target === $("#checkoutModal")) closeCheckout(); });
   $("#checkoutForm").addEventListener("submit", handleCheckout);
-  $("#newsletterForm").addEventListener("submit", (e) => { e.preventDefault(); toast("Newsletter signup needs an email service connection."); });;
+  $("#newsletterForm").addEventListener("submit", (e) => { e.preventDefault(); toast("Newsletter signup needs an email service connection."); });
   renderCart();
   loadProducts();
 }
