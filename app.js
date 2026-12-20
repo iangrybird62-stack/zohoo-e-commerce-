@@ -409,6 +409,6 @@ function init() {
   $("#checkoutForm").addEventListener("submit", handleCheckout);
   $("#newsletterForm").addEventListener("submit", (e) => { e.preventDefault(); toast("Newsletter signup needs an email service connection."); });
   renderCart();
-  loadProducts();;
+  loadProducts();
 }
 init();
