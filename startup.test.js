@@ -82,4 +82,4 @@ test("schema migration keeps existing orders and adds the new columns idempotent
     db.close();
   }
   fs.rmSync(dir, { recursive: true, force: true });
-});
+})
