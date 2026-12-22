@@ -186,4 +186,4 @@ test("payment must cover shipping: a product-only amount is rejected, the full a
   const full = await store.post("/api/verify-payment", payment(store, order, { id: "pay_TESTship02", amount: 59800 }));
   assert.equal(full.status, 200);
   assert.equal(store.row(order.orderId).payment_status, "paid");
-});;
+});
