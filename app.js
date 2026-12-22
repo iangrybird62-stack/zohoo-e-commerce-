@@ -411,4 +411,4 @@ function init() {
   renderCart();
   loadProducts();;
 }
-init();;;
+init();;
