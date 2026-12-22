@@ -124,4 +124,4 @@ Edit the `PRODUCTS` array near the top of `server.js` (prices in rupees; sizes p
 - [ ] Persistent disk attached and backups arranged
 - [ ] Live Razorpay keys and webhook configured; auto-capture on
 - [ ] Privacy, terms, refund/shipping policies and contact details published
-- [ ] Real products and licensed images added; rate limiting/monitoring considered (see limitations)..
+- [ ] Real products and licensed images added; rate limiting/monitoring considered (see limitations).
