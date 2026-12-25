@@ -538,4 +538,4 @@ function start() {
 
 if (require.main === module) start();
 
-module.exports = { createApp, loadConfig, openDatabase, assertProductionConfig, missingRequiredConfig, missingOptionalConfig, overallNotificationStatus, PRODUCTS, CHANNELS };
+module.exports = { createApp, loadConfig, openDatabase, assertProductionConfig, missingRequiredConfig, missingOptionalConfig, overallNotificationStatus, PRODUCTS, CHANNELS };;
